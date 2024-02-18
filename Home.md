@@ -9,7 +9,7 @@ While this guide is designed to be self-paced and self-taught, we highly recomme
 Based on learning theories like socratic methods, project-based learning, and development of self-awareness and mindset, we established a curriculum that explores technologies like SQL, Python, architecture, back-end, front-end, and more. Each module should take an average of 5 hours to complete.
 | Module      | Date        | Seminar Materials | Assignments | Toolkit     | Discussion
 | ----------- | ----------- | ----------------- | ----------- | ----------- | -----------
-| 1    | Feb 10 2024 | Coming Soon! | Coming Soon! | Coming Soon! | Coming Soon!
+| 1    | Feb 10 2024 | Coming Soon! | [Here](https://docs.google.com/presentation/d/1nIV-0rxQ8p7hP5ZyHbH1G4nWfefwa_mKwlfvvIB0BnU/edit?usp=sharing) | Coming Soon! | Coming Soon!
 | 2 :star:           | Feb 17 2024 | Coming Soon! | Coming Soon! | Coming Soon! | Coming Soon!
 | 3           | Feb 24 2024 | Coming Soon! | Coming Soon! | Coming Soon! | Coming Soon!
 | 4           | Mar 9 2024  | Coming Soon! | Coming Soon! | Coming Soon! | Coming Soon!
