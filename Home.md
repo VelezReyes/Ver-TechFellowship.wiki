@@ -10,7 +10,7 @@ Based on learning theories like socratic methods, project-based learning, and de
 | Module      | Date        | Seminar Materials | Assignments | Toolkit     | Discussion
 | ----------- | ----------- | ----------------- | ----------- | ----------- | -----------
 | 1    | Feb 10 2024 | [Here](https://docs.google.com/presentation/d/1nIV-0rxQ8p7hP5ZyHbH1G4nWfefwa_mKwlfvvIB0BnU/edit?usp=sharing) | Coming soon! | Coming Soon! | Coming Soon!
-| 2 :star:           | Feb 17 2024 | Coming Soon! | Coming Soon! | Coming Soon! | Coming Soon!
+| 2 :star:           | Feb 17 2024 | [Here](https://docs.google.com/presentation/d/1clWoxfUFArTLeYHmVICpwgX7XJ9IpDhqbcN049YsCkQ/edit?usp=sharing) | Coming Soon! | Coming Soon! | Coming Soon!
 | 3           | Feb 24 2024 | Coming Soon! | Coming Soon! | Coming Soon! | Coming Soon!
 | 4           | Mar 9 2024  | Coming Soon! | Coming Soon! | Coming Soon! | Coming Soon!
 | 5           | Mar 16 2024 | Coming Soon! | Coming Soon! | Coming Soon! | Coming Soon!
