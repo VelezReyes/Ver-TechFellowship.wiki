@@ -102,3 +102,45 @@ For the following week we selected 10 exercises with medium level from **Exercis
 - [DSA tutorials](https://www.geeksforgeeks.org/data-structures/?ref=shm)
 
 ***
+
+# Week 3 - Assignments
+
+## APIs
+Please review your fundamentals of RESTfull API design! Here are some videos and articles to brush up on the language and how to think about creating APIs using best practices.
+- [Intro](https://www.youtube.com/watch?v=Q-BpqyOT3a8) (video)
+- ⭐ [Postman Article](https://www.postman.com/what-is-an-api/)
+- [Red Hat article](https://www.redhat.com/en/topics/api/what-are-application-programming-interfaces)
+- [AWS article](https://aws.amazon.com/what-is/api/)
+
+**Tutorials**
+- [Create a RESTfull API with Node.js](https://www.youtube.com/playlist?list=PL55RiY5tL51q4D-B63KBnygU6opNPFk_q) (video)
+
+**Resources**
+- [Public APIs](https://github.com/public-apis/public-apis)
+- [Postman Learning Center](https://learning.postman.com/docs/introduction/overview/)
+
+## Git
+Yes we are allll using Git all the time! However, do you _really_ know how to use Git well? In industry, you will be using Git on large teams which means understanding version control a bit more in depth past just the typical `clone`, `pull`, `push`, and `merge`. Resolving conflicts, creating patches, looking through logs... these are all thing we hope you will eventually get comfortable with!
+
+**References**
+- [Introduction videos](https://git-scm.com/videos)
+- [Documentation](https://git-scm.com/doc)
+
+###Practice
+- [W3Cs git tutorial](https://www.w3schools.com/git/default.asp?remote=github) - Finish till the "Git GitHub Send Pull Request” lesson
+or
+- [Git Immersion](https://gitimmersion.com/lab_01.html) - Go till Lab 44 lesson
+
+## Data structures and algorithms exercises
+5 exercises to practice data structures and algorithms
+
+
+|name | link
+-- | --
+Find maximum length sub-array having equal number of 0’s and 1’s | http://www.techiedelight.com/find-maximum-length-sub-array-equal-number-0s-1s/
+Find the minimum or maximum of two integers without using branching | http://www.techiedelight.com/find-minimum-maximum-two-integers-without-using-branching/
+Calculate height of a binary tree \| Iterative & Recursive | http://www.techiedelight.com/calculate-height-binary-tree-iterative-recursive/
+In-place rotate the matrix by 90 degrees in clock-wise direction | http://www.techiedelight.com/place-rotate-matrix-90-degrees-clock-wise-direction/
+Word Break Problem | http://www.techiedelight.com/word-break-problem/
+
+***
