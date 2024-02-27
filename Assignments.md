@@ -42,13 +42,13 @@ At the end of Week 3, you complete a 1 hour-long test that will cover Typescript
 
 # Week 2 - Assignments
 
-## [HOME GROUP] Fullstack Application with Real World SWE
+## Fullstack Application with Real World SWE
 
-As a home group, you will have until March 1st, 9:00pm COL to complete several milestones of a fullstack application together! Please read the [assignment](https://docs.google.com/document/d/1BNnUUI05_Ll2oFdM_4Zz0ARlVaGtGn0WL-m1wsVZ4G0/edit) in detail feel free to ask questions in #technical for followups.
+This assignment was conducted with groups of 3-4 people. However, you can complete several milestone of fullstack application by yourself. Please read the [assignment](https://docs.google.com/document/d/1BNnUUI05_Ll2oFdM_4Zz0ARlVaGtGn0WL-m1wsVZ4G0/edit) in detail and feel free to reach out in the discussions section in case of any questions
 
-## [INDIVIDUAL] TypeScript, Python and Data
+## TypeScript, Python and Data
 
-For the following week we selected 10 exercises with medium level from **Exercism** platform to practice Python, Typescript, Data structures and algorithms
+10 exercises with medium level from **Exercism** platform to practice Python, Typescript, Data structures and algorithms
 
 ## TypeScript practice
 10 exercises from exercism platform
@@ -120,7 +120,7 @@ Please review your fundamentals of RESTfull API design! Here are some videos and
 - [Postman Learning Center](https://learning.postman.com/docs/introduction/overview/)
 
 ## Git
-Yes we are allll using Git all the time! However, do you _really_ know how to use Git well? In industry, you will be using Git on large teams which means understanding version control a bit more in depth past just the typical `clone`, `pull`, `push`, and `merge`. Resolving conflicts, creating patches, looking through logs... these are all thing we hope you will eventually get comfortable with!
+We know–every coder uses Git all the time. But using it well is a different story. Using Git is beyond  the typical `clone`, `pull`, `push`, and `merge`. Resolving conflicts, creathing patches, looking through logs are also goals you should set for your own learning. 
 
 **References**
 - [Introduction videos](https://git-scm.com/videos)
