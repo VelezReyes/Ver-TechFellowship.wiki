@@ -10,9 +10,9 @@ Based on learning theories like socratic methods, project-based learning, and de
 | Module      | Date        | Seminar Materials | Assignments | Toolkit     | Discussion
 | ----------- | ----------- | ----------------- | ----------- | ----------- | -----------
 | 1    | Feb 10 2024 | [Here](https://docs.google.com/presentation/d/1nIV-0rxQ8p7hP5ZyHbH1G4nWfefwa_mKwlfvvIB0BnU/edit?usp=sharing) | [Here](https://github.com/VelezReyes/Ver-TechFellowship/wiki/Assignments#week-1) | Coming Soon! | Coming Soon!
-| 2 :star:           | Feb 17 2024 | [Here](https://docs.google.com/presentation/d/1clWoxfUFArTLeYHmVICpwgX7XJ9IpDhqbcN049YsCkQ/edit?usp=sharing) | [Here](https://github.com/VelezReyes/Ver-TechFellowship/wiki/Assignments#week-2---assignments) | Coming Soon! | Coming Soon!
-| 3           | Feb 24 2024 | Coming Soon! |[Here](https://github.com/VelezReyes/tech-fellows-col-2024/wiki/Assignments#week-3---assignments) | Coming Soon! | Coming Soon!
-| 4           | Mar 9 2024  | Coming Soon! | Coming Soon! | Coming Soon! | Coming Soon!
+| 2            | Feb 17 2024 | [Here](https://docs.google.com/presentation/d/1clWoxfUFArTLeYHmVICpwgX7XJ9IpDhqbcN049YsCkQ/edit?usp=sharing) | [Here](https://github.com/VelezReyes/Ver-TechFellowship/wiki/Assignments#week-2---assignments) | Coming Soon! | Coming Soon!
+| 3           | Feb 24 2024 | [Here] (https://docs.google.com/presentation/d/1YBilg0ZkDuKeLULRT12gROojC4p8jCnJw7Gw53Zl5Sg/edit#slide=id.g2a28fb4b642_0_12) |[Here](https://github.com/VelezReyes/tech-fellows-col-2024/wiki/Assignments#week-3---assignments) | Coming Soon! | Coming Soon!
+| 4  :star:         | Mar 9 2024  | Coming Soon! | Coming Soon! | Coming Soon! | Coming Soon!
 | 5           | Mar 16 2024 | Coming Soon! | Coming Soon! | Coming Soon! | Coming Soon!
 | 6           | Apr 6 2024  | Coming Soon! | Coming Soon! | Coming Soon! | Coming Soon!
 | 7           | Apr 13-14 2024| Coming Soon! | Coming Soon! | Coming Soon! | Coming Soon!
