@@ -3,7 +3,7 @@
 - [Home]
   - [Syllabus]
 - [Key Concepts] 
----
+
 | Assignments | Toolkits |
 |-------------|----------|
 | [Week 1]    | [Toolkit 1] |
