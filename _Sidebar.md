@@ -3,7 +3,6 @@
 - [Home]
   - [Syllabus]
 - [Key Concepts] 
----
 - Assignments
   - [Week 1]
   - [Week 2]
