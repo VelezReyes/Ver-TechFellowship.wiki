@@ -3,12 +3,15 @@
 - [Home]
   - [Syllabus]
 - [Key Concepts] 
-
-| Assignments | Toolkits |
-|-------------|----------|
-| [Week 1]    | [Toolkit 1] |
-| [Week 2]    | [Toolkit 2] |
-| [Week 3]    | [Toolkit 3] |
+---
+- Assignments
+  - [Week 1]
+  - [Week 2]
+  - [Week 3]
+- Toolkits
+  - [Toolkit 1]
+  - [Toolkit 2]
+  - [Toolkit 3]
 
 
 <!--Resources-->
