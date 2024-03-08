@@ -13,9 +13,9 @@ a bit more. That "bit more" has a lot to do with solving problems.
 
 ## Before Solving, Understanding.
 
-The demands of the market, clients, or deadlines may require quick results that lead us to want to start solving as soon 
+The demands of the market 〽️ :bar_chart:, clients, or deadlines may require quick results that lead us to want to start solving as soon 
 as possible. But it is important before attempting to solve anything to have a clear understanding of the problem. To 
-achieve this, we will need a lot of constant communication and an effective and efficient organization and planning process.
+achieve this, we will need a lot of constant communication 💬 and an effective and efficient organization and planning process.
 Here is where we remember that we are not alone, that there are many people who support us directly and indirectly by sharing
 their knowledge; such as those who develop frameworks for optimizing these processes.
 
@@ -67,7 +67,7 @@ Take action (follow procedures, conduct research, try new ideas, or stabilize), 
 
 Check out this resource if you want a [deeper understanding].
 
-### Decision-making Tools
+### Decision-making Tools 🧰
 You might now think that generating repetitive processes is the way to go, which may seem like the approach the framework is seeking. But it's quite the opposite; what you should develop is a resilient capacity for adaptation and coping with the challenges that arise. The **VUCA** method can help us face this. It's quite simple; the problem and solution lie in the acronym: ***V**olatility--**V**ision, **U**ncertainty--**U**nderstand, **C**omplexity--**C**larity, and **A**mbiguity--**A**gility*. [Here you can delve a little deeper].
 
 There's also a concept that will help you improve your awareness when making decisions: [Cognitive Biases]. We could say that these are cognitive shortcuts we use to deal with the countless stimuli and situations that arise in our social dynamics as living beings. There are many of them, so don't waste your time trying to memorize them all. They're inevitable, but it's important to investigate and learn to identify them. Here's an example of the [Framing Effect] where you can learn a little more about it.
