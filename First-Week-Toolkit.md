@@ -3,14 +3,15 @@
 
 **Ver+Tech-Fellowship**
 
-Created by **[VélezReyes+]** philanthropic platform, [Ver+ Tech Fellowship] is a talent acceleration focused on creating and supporting the next generation of Colombian technological leaders. In Colombia, you can easily predict a child’s future from the very minute they are born. The solution is for every child to access the opportunities to build their own future, a guiding pillar for VélezReyes+. Committed to creating a world with equal access to opportunities, VélezReyes+ made public to all Ver+ Tech Fellowship applicants the Fellowship’s curriculum to make it possible for more people to reach their potential in technology and beyond.
+Created by **[VélezReyes+]**💜 philanthropic platform, [Ver+ Tech Fellowship] is a talent acceleration focused on creating and supporting the next generation of Colombian 🇨🇴 technological leaders. In Colombia, you can easily predict a child’s future from the very minute they are born 👶🏽. The solution is for every child to access the opportunities to build their own future, a guiding pillar for VélezReyes+. Committed to creating a world with equal access to opportunities ⚖️, VélezReyes+ made public to all Ver+ Tech Fellowship applicants the Fellowship’s curriculum to make it possible for more people to reach their potential in technology and beyond.
 
-## What You Should Expect
+## What You Should Expect 🤔
 
-We will weekly update this project until the last week of the program. This program is essentially structured towards people who have at least some experience with coding, and throughout the first weeks it will include a lot of Spanish before smoothly transitioning to English-immersed lessons. You are encouraged to use an IDE like Visual Studio Code to complete exercises and future projects; be patient, curious, and enterprising to study the curriculum and find solutions; and cultivate self-discipline and commitment to complete this project.
+We will weekly update this project until the last week of the program. This program is essentially structured towards people who have at least some experience with coding 👨🏽‍💻👩🏽‍💻, and throughout the first weeks it will include a lot of Spanish before smoothly transitioning to English-immersed lessons. You are encouraged to use an IDE like Visual Studio Code to complete exercises and future projects; be patient, curious, and enterprising to study the curriculum and find solutions; and cultivate self-discipline and commitment to complete this project.
 
-While this guide is designed to be self-paced and self-taught, we highly recommend you to set learning goals. Take your time and join us as the next Colombian tech leader.
-Our First Session Reflections
+While this guide is designed to be self-paced and self-taught, we highly recommend you to set learning goals 📃. Take your time and join us as the next Colombian tech leader.
+
+## Our First Session Reflections 🤔
 
 - What is one thing that you are passionate about and why?/ ¿Qué es algo que te apasiona y por qué?
 
@@ -21,16 +22,17 @@ Our First Session Reflections
 -  Is there anything that anyone shared that touched you in some way? / ¿Hay algo que alguien haya compartido que te haya tocado de alguna manera?
 
 
-What is one rule or agreement that you’d want to guide yourself with while exploring this project in order to achieve your hopes and expectations? This can be technology-related or not. For example, I want to challenge myself to reach out more to others because I’m very shy. Or organize my time better. Or sleep before midnight. It can be any type of agreement: what time of agreement would you like to settle with yourself to achieve what you want?
+What is one rule or agreement 📝 that you’d want to guide yourself with while exploring this project in order to achieve your hopes and expectations? This can be technology-related or not. For example, "I want to challenge myself to reach out more to others because I’m very shy 🙈" . Or organize my time better. Or sleep before midnight. It can be any type of agreement: what time of agreement would you like to settle with yourself to achieve what you want?
 
 ## Curriulum
 
-Based on learning theories like socratic methods, project-based learning, and development of self-awareness and mindset, we established a curriculum that explores technologies like SQL, Python, architecture, back-end, front-end, and more. Each module should take an average of **5 hours** to complete.
-Resources to Improve Your English
+Based on learning theories like socratic methods, project-based learning, and development of self-awareness and mindset, we established a curriculum that explores technologies like SQL, Python🐍, architecture, back-end, front-end, and more. Each module should take an average of **5 hours** to complete.
+
+### Resources to Improve Your English
 
 - We will have the great challenge that as you progress, communications will be prioritized in English 🎆. This will be gradual, you should not worry, but we invite you to challenge yourself 💪🏽! Discover all that you can achieve!
 
-- It is very important that mastery of English is part of your daily life, not something limited to your practice spaces. For this, it is important:
+- It is very important that mastery of English is part of your daily life, not something limited to your practice spaces. For this, it is important.
 
 - Set up your digital environment in English: set the language of your cell phone, computer, and any other device to English.
  Do you like to share your ideas or have you always wanted to? You could try writing about what you are passionate about in English and publishing it on a platform.
