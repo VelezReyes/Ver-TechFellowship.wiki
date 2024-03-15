@@ -1,4 +1,4 @@
-#Connecting with Others 🧑🏽‍🤝‍🧑🏽
+# Connecting with Others 🧑🏽‍🤝‍🧑🏽
 
 Let's connect 🔌, and not just to the database, well, maybe that too. Let's tap into that vast well of knowledge, emotions, and challenges that other people can offer. All those individuals who work with us, whom we want to work with, or simply those we want to share something with.
 
@@ -77,6 +77,8 @@ It's challenging to bring oneself into the conversation, perhaps revealing somet
 
 >[!NOTE]
 > Different studies have found that 85% of people, regardless of their level or experience, feel nervous when talking to others. We believe the other 15% are lying.
+
+---
 
 We want to wrap this up by recommending these two resources: first, [how to Get Good at Small Talk, and Even Enjoy It], and second, [overcoming Bad Inner Voices]. Lastly, since we're touching on the topic of feedback, here are insights from some of the top technology leaders and CEOs on what they want from new leaders in technology.
 
