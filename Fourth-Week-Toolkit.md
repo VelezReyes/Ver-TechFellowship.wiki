@@ -44,7 +44,7 @@ We wanted to bring you these words to confront those ideas of insecurity and fea
 
 ## Being interested, not interesting.
 
-The key to maintaining a good conversation, one that flows smoothly and where both parties feel comfortable, is to genuinely show interest in what the other person has to say. Understand that everyone has something very interesting to share. Now that we've embraced the idea of feedback as something positive, we can consider how to show interest and establish a connection in our conversations. The secret lies in listening—truly listening 👂🏽 to what the other person is trying to convey and making an honest effort to understand their perspective. Don't just listen to respond. Don't try too hard to appear cool, smart, or interesting; instead, be genuinely interested.
+The key to maintaining a good conversation, one that flows smoothly and where both parties feel comfortable, is to genuinely show interest in what the other person has to say. Understand that everyone has something very interesting to share. Now that we've embraced the idea of feedback as something positive, we can consider how to show interest and establish a connection in our conversations. The secret lies in [listening—truly] listening 👂🏽 to what the other person is trying to convey and making an honest effort to understand their perspective. Don't just listen to respond. Don't try too hard to appear cool, smart, or interesting; instead, be genuinely interested.
 
 Now we invite you to watch this interview, an interesting exercise that can give us some good ideas. 🎬
 
@@ -60,6 +60,9 @@ Let's recap the main elements we can gather to have a good conversation:
 - Provide context, explain why it's important to you 💡.
 - Also, remember that letting others know you're paying attention can facilitate communication 👂🏽.
 - Take advantage of others' expertise; it's an excellent way to approach new topics for learning 🧑‍🎓.
+
+
+![listening tips)](https://github.com/VelezReyes/Ver-TechFellowship/assets/92340758/84076bb3-1596-4422-978e-12cc1980995b)
 
 This may raise some concerns 💭, as expressed by our Tech Fellow Felipe: "How do you avoid coming across as too intense or try-hard?" Here, it's crucial to practice active listening and pay attention to what the person is telling us; we'll see the signals of how far the other person wants to go. Elaborate progressively and consciously. The Tech Fellows also did the exercise, and here are their reflections:
 
@@ -91,6 +94,7 @@ We want to wrap this up by recommending these two resources: first, [how to Get 
 [short video]: https://www.youtube.com/watch?v=xAUJYP8tnRE
 [Here]: https://www.youtube.com/watch?v=gTkxwkCJA-E
 [secrets to giving feedback]: https://www.youtube.com/watch?v=wtl5UrrgU8c
+[listening—truly]: https://www.ted.com/talks/julian_treasure_5_ways_to_listen_better?language=en
 [these questions]: https://www.nytimes.com/es/2015/02/10/espanol/cultura/las-36-preguntas-que-llevan-al-amor.html
 [how to Get Good at Small Talk, and Even Enjoy It]: https://www.youtube.com/watch?v=IRG-YubP1rw
 [overcoming Bad Inner Voices]: https://www.youtube.com/watch?v=gGuZVuUBeiQ
