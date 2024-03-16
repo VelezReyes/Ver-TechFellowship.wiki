@@ -61,6 +61,7 @@ Let's recap the main elements we can gather to have a good conversation:
 - Also, remember that letting others know you're paying attention can facilitate communication 👂🏽.
 - Take advantage of others' expertise; it's an excellent way to approach new topics for learning 🧑‍🎓.
 
+## Maintaining balance
 
 ![listening tips)](https://github.com/VelezReyes/Ver-TechFellowship/assets/92340758/84076bb3-1596-4422-978e-12cc1980995b)
 
@@ -79,8 +80,7 @@ It's challenging to bring oneself into the conversation, perhaps revealing somet
 ![how-to-start-a-conversation-4582339-5c6f2d15c9e77c000151ba0f](https://github.com/VelezReyes/Ver-TechFellowship/assets/92340758/e3c261c7-3c3a-4175-b50e-c23965934298)
 
 >[!NOTE]
-> Different studies have found that 85% of people, regardless of their level or experience, feel nervous when talking to others. We believe the other 15% are lying.
-
+> Different studies have found that 85% of people, regardless of their level or experience, feel nervous when talking to others. We believe the other 15% are lying 😆. If you want to tackle this better, practice with these apps: [Headspace] and [insight timer]
 ---
 
 We want to wrap this up by recommending these two resources: first, [how to Get Good at Small Talk, and Even Enjoy It], and second, [overcoming Bad Inner Voices]. Lastly, since we're touching on the topic of feedback, here are insights from some of the top technology leaders and CEOs on what they want from new leaders in technology.
@@ -95,6 +95,8 @@ We want to wrap this up by recommending these two resources: first, [how to Get 
 [Here]: https://www.youtube.com/watch?v=gTkxwkCJA-E
 [secrets to giving feedback]: https://www.youtube.com/watch?v=wtl5UrrgU8c
 [listening—truly]: https://www.ted.com/talks/julian_treasure_5_ways_to_listen_better?language=en
+[Headspace]: https://play.google.com/store/apps/details?id=com.getsomeheadspace.android&hl=en&gl=US
+[insight timer]: https://apps.apple.com/es/app/insight-timer-meditaci%C3%B3n/id337472899
 [these questions]: https://www.nytimes.com/es/2015/02/10/espanol/cultura/las-36-preguntas-que-llevan-al-amor.html
 [how to Get Good at Small Talk, and Even Enjoy It]: https://www.youtube.com/watch?v=IRG-YubP1rw
 [overcoming Bad Inner Voices]: https://www.youtube.com/watch?v=gGuZVuUBeiQ
