@@ -67,7 +67,7 @@ Se debe tener clientes, revenuew y proyectarse con la optención de ganacia sabi
 
 Queremos cerrar presentandote este video de Oscar, nuestro invitado y súper estreña en la compresión de lo realmente importante para ser ingeniero de software y comprender el modelo de negocio.
 
-[![Interview video](https://github.com/VelezReyes/Ver-TechFellowship/assets/92340758/53d975c5-07a0-4460-9119-d226731b4b89)](TODO)
+[![Interview video](https://github.com/VelezReyes/Ver-TechFellowship/assets/92340758/53d975c5-07a0-4460-9119-d226731b4b89)](https://vimeo.com/928870027?share=copy)
 
 >[!NOTE]
 >Queremos ofrecerte un último recurso, relacionado con AWS y además es un juego. Es un divertido juego para aprender de AWS, aquí un [video of introduction] and the [link to the game].
