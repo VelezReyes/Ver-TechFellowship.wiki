@@ -1,5 +1,10 @@
 # Connecting with the Business Model
 
+//Pasar video por acá
+
+//Mateo y Julian videos 
+
+ilustrar
 En la sesión anterior conectamos con los otros para entender mejor los problemas y las necesidades de los otros. En el desarrollo de software ya nos hemos dado cuenta que no es sólo código y elementos técnicos de software. Hay un elemento más que queremos agregar a está formula: el modelo de negocio. Nuestras soluciones de software van enfocadas a resolver una necesidad o mejorar algo y es importante que la solución esté enmarcada en un modelo de negocio que permita un funcionamiento sustentable, atractivo y accesible. 
 
 ![business canvas](https://github.com/VelezReyes/Ver-TechFellowship/assets/92340758/216cf9dd-871a-4eac-a48d-74fe16870e5f)
