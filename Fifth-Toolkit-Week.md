@@ -2,6 +2,9 @@
 
 In the previous session, we connected with others to better understand their problems and needs. In software development, we have already realized that it's not just about code and technical software elements. There's one more element we want to add to this formula: the business model. Our software solutions are aimed at addressing a need or improving something, and it's important that the solution is framed within a business model that allows for sustainable, attractive, and accessible operation.
 
+![business canvas](https://github.com/VelezReyes/Ver-TechFellowship/assets/92340758/216cf9dd-871a-4eac-a48d-74fe16870e5f)
+
+## Introducing Oscar Peña 🎆 
 
 Before we begin, we want to introduce you to a very important person in the Tech world in Colombia 🇨🇴. He is [Oscar Peña], a talented engineer, a scholarship recipient, an entrepreneur, and here are some ideas on how he presents himself:
 
@@ -10,90 +13,106 @@ Before we begin, we want to introduce you to a very important person in the Tech
 - Interest in other cultures: traveled to Japan and did his master's degree
 - Entrepreneurship and accessibility: provides faster Internet access at affordable prices
 
-![brief introduce of Oscar](https://github.com/VelezReyes/Ver-TechFellowship/assets/92340758/4390baa3-c3ff-4cdd-a98f-6ae4e2d0124d)
+|![brief introduce of Oscar](https://github.com/VelezReyes/Ver-TechFellowship/assets/92340758/4390baa3-c3ff-4cdd-a98f-6ae4e2d0124d)|![ways](https://github.com/VelezReyes/Ver-TechFellowship/assets/92340758/39a8e64e-36db-4abd-900c-afb9786a67b8)|
+|---|---|
 
-Es una persona con mucha experiencia y mucho y aportar. Nuestros Tech Fellows no desaprovecharon está oportunidad, por lo cual queremos compartir algunas de sus preguntas y las respuestas dadas por Oscar. 
+### Some Reflections from the Session with Oscar
 
-
+He is a person with a lot of experience and much to contribute. Our Tech Fellows did not miss this opportunity, so we want to share some of their questions and the answers given by Oscar.
 
 [Insert here videos of Julian and Mateo] 👀
 
-ilustrar
-En la sesión anterior conectamos con los otros para entender mejor los problemas y las necesidades de los otros. En el desarrollo de software ya nos hemos dado cuenta que no es sólo código y elementos técnicos de software. Hay un elemento más que queremos agregar a está formula: el modelo de negocio. Nuestras soluciones de software van enfocadas a resolver una necesidad o mejorar algo y es importante que la solución esté enmarcada en un modelo de negocio que permita un funcionamiento sustentable, atractivo y accesible. 
+The world of entrepreneurship has many challenges, and one of the biggest is the emotional one.
 
+|<img width="1000" alt="jorney emotional" src="https://github.com/VelezReyes/Ver-TechFellowship/assets/92340758/9727d168-3160-40c2-9025-935e83c882dc">|<img width="1000" alt="diego question" src="https://github.com/VelezReyes/Ver-TechFellowship/assets/92340758/1a9a36ca-b08e-473a-b942-8a053d79e8f2">|
+|--|--|
 
+Also needs certain leadership skills 🍃.
+
+<p align="center">
+  <img width="800" alt="jonathan tech leader" src="https://github.com/VelezReyes/Ver-TechFellowship/assets/92340758/e44debd5-43fc-4d5c-b751-3f57b4d018f5">
+</p>
+
+But it always carries a risk, which must be kept very present.
+
+|<img width="1000" alt="risk" src="https://github.com/VelezReyes/Ver-TechFellowship/assets/92340758/5e260a08-d5a3-4ef3-9de1-cdffb5d12490">|<img width="1000" alt="understanding the market" src="https://github.com/VelezReyes/Ver-TechFellowship/assets/92340758/436de608-f6e7-4fda-89e4-c72112dedd13">|
+|--|--|
+
+Now, let's finish this with the reflection of our favorite CTO.
+
+>"We are calling our Fellows leaders because we understand that leadership can manifest itself in a variety of contexts, whether as an individual contributor, an entrepreneur, an executive, or a manager. Each of these roles demands different leadership qualities, and it is our goal to delve deeper into how these characteristics apply and evolve in each situation throughout the program. You can work in many sectors - academia, management, development - with your technology knowledge."
+>
+>**Karen Sun**
 
 ## Reflection on What is Important as a Software Engineer.
 
-Algunas ideas que rescatamos de los los Tech Fellows durante su proceso de trabajo en equipo. Seguro esto te puede dar una visión clara de como personas como tú afrontan y comprenden diferentes desafías. 
+Now let's take a look at some ideas we gathered from the Tech Fellows during their teamwork process. Surely, this can give you a clear vision of how people like you face and understand different challenges.
 
-Los principales puntos de aprendizaje o más relevtantes estuvieron al rededor de CI/CD, AWS y el trabajo en equipo. Aquí la experiencia de José con CI/CD
+The main learning points or most relevant ones were around CI/CD, AWS, and teamwork. Here's José's experience with CI/CD:
 
-> "Yo la verdad no sabía mucho, tenía cierta idea de como se debería hacer, pero como llegar a cada detalle, no. Lo que más me ayudó fue poder aplicarlo y llevarlo a practica con la ayuda de mis compañeros y terminó siendo lo que más me gustó. 
+>'To be honest, I didn't know much about it; I had a certain idea of how it should be done, but how to get into every detail, no. What helped me the most was being able to apply it and put it into practice with the help of my teammates, and it ended up being what I liked the most.'
 >
 > José Fernando.
 
-Ante está experiencia muchos de los fellows se sintieron indentificados, seguramente puede que tú también. Ahí es dónde el trabajo en equipo, la apertura mental, la mentalidad de crecimiento y el continuo aprendizaje te va dar la llave 🔑 para afrontar estos retos. 
+In light of this experience, many of the fellows felt identified, and surely you might too. This is where teamwork, open-mindedness, a growth mindset, and continuous learning will give you the key 🔑 to face these challenges.
 
-El proceso reflexivo sobre nuestro desempeño no solo nos sirve para identificar que hemos hecho, sino también darnos un camino hacia dónde ir. La prospección de lo que se viene se hace mucho más clara. Los Tech Felows nos contaron que quieren trabajar más en arquitectura de software para desarrollar de una manera más organizada y escalable; así como partir más tiempo y conocimiento con los compañeros, como para aprender más sobre Pipelines 💪🏽. 
+Reflecting on our performance not only helps us identify what we have done but also gives us a path to where to go. Prospecting what is to come becomes much clearer. The Tech Fellows told us that they want to work more on software architecture to develop in a more organized and scalable way, as well as to spend more time and knowledge with their peers, to learn more about Pipelines 💪🏽 :octocat:.
 
->"En mi equipo mi compañero Jacobo conocemo mucho de Terraform, esto me podría ayudar mucho a entender mejor el CI/CD y profundizar un poco más. 
+>"In my team, my colleague Jacobo knows a lot about Terraform, this could help me a lot to better understand CI/CD and delve a little deeper.
 >
->Marlon
+>Marlon"
 
-Ya tenemos una pequeña idea sobre what matters as a Software Engineer, ahora vamos a ver qué es lo que importa en el negocio. Lo que buscamos es aplicar el conocimiento de las ciencias básicas para mejorar el mundo y llegar al punto de que se siente muy normalizadas esas mejoras. Por ejemplo, en nuestra historia de la humanidad, pasamos 190.000 años sin agricultura 🌤️, aumentando nuestra calidad de vida hacie 1800 en la revolución industrial, la primera. Aquí podemos ver como ha cambiado la expectativa de vida y nuestro poder adquisitivo a medida que la tecnología mejora en diferentes paises.
+Now we have a small idea of what matters as a Software Engineer, now let's see what matters in the business. What we seek is to apply the knowledge of basic sciences to improve the world and reach the point where these improvements feel very normalized. For example, in our human history, we spent 190,000 years without agriculture 🌤️, increasing our quality of life by 1800 with the first industrial revolution. Here we can see how life expectancy and purchasing power have changed as technology improves in different countries.
+
 <img width="1000" alt="Screenshot 2024-03-29 111007" src="https://github.com/VelezReyes/Ver-TechFellowship/assets/92340758/0f0a7c5c-3cbd-4c9f-aae8-0f9de696f9d7">
 
-## Por dónde empezar?
+## Where to Start?
 
-No tienes que tener una actitud de emprendedor, incluso si trabajas para alguien más, en una gran compañía o startup, seguira siendo muy relevante. Ahora ;) si pensamos como emprendedor podríamos comprender esto mucho mejor. Lo primero es tner algo claro, **Toda historia de exito, es una larga historia de fracasos** y algunas veces puede parecer que el camino a tener exito es plano y sencillo. Esto puede deberse a la forma en que nos cuentan las historias de exito y tal vez al Bias Curse of Knowledge de quienes nos la cuenta. Tampoco olvidar que si vas a iniciar en el mundo del emprendimiento esto conlleva unas ventajas y desventajas y debes analizar cuidadosamente tu alineamiento con esto.
-
-![IMG-20170623-WA0030](https://github.com/VelezReyes/Ver-TechFellowship/assets/92340758/4f441635-ba67-4e1c-aeb6-dbad4eccc768)
-
-Crear valor y pensar a largo plazo con paciencia podría ser un buen punto de inicio. Nadie ha iniciado con una idea clara sobre cual es negocio o si quiera si quería construir dicho negocio. Algo que puede influeciarte de gran manera es:
-- Mantener una fuerte red de contactos que te nutran de diferentes ideas. 
-- Conocer culturas variadas y totalmente diferentes que te den una perspectiva más amplia.
-- Educarte, mucho y constantemente
-- Encontrar tu punto de mayor impacto potencial. 
-- Muchas, demasiadas herramientas emocionales y apoyo emocional para afrontar los retos y fracasos.
-- Saber con qué recursos dispones, con qué podrías comenzar ahora mismo.
-
-Durante este proceso duro y un poco accidentado, puede que recibas algunos comentarios sobre "estás loco, eso no tiene sentido" y te sientas un poco solo y que tus ideas no tiene valor. Pero tal vez podrías pensar "Qué es lo peor qué puede pasar?", darle un contexto a tus ideas y entender que las posibilidades obtener exito pesan mucho más que las consecuencias de esos fracasos que en perspectiva, tal vez no son tan graves. Por lo menos el aprendizaje ya sería suficiente. También puedes olvidarte de eso de ir por solitario, hay mucha gente en el mundo dispuesta a ayudarte, aquí puedes entender mejor sobre [how to find people to work with you]. Finalmente queremos darte una idea final aportada por Oscar founder and CTO y many succesful Tech-companies, ante la pregunta ¿cual fue el reto más grande que se encontró? Su respuesta tiene mucho que ver con el [Loss Aversion Bias] y es lo que nos lleva a continuar en proyectos que ya había fracaso hace mucho, incluso teniendo muy claras sus señales.
-
->"Es difícil desidir cual, pero creo que lo más difícil para todos es entender que el marcado no quiere tu producto o no está dispuesto a pagarlo a precio sustentable. Tiene que ver con el Product Market Fit. Darse cuenta que estás equivocado. Hay que detenerse a reflexionar sobre qué está pasando y al mismo tiempo contiuar empujando y ejecutando con persistencia."
->
-> Oscar. 
-
-![03-Loss-Aversion-how-to-use-it-to-increase-conversions](https://github.com/VelezReyes/Ver-TechFellowship/assets/92340758/2aa2c4ec-5970-4603-a8ce-cb22bb0d4cc6)
-
-## Entendiendo las señales y conectando con el mercado.
-
-Recuerda muy bien que estamos conectado en la sociedad que hacemos parte de un entramado complejo y que nuestra sociedad está básado en cooperación. Teniendo esto en mente podemos comenzar con lo relacionado a las señales. Puedes comenzar "construyendo your network in the area of the problem you want to solve and You have to do your own investor mapping!" Preguntandote, "which companies or startups are doing something similar in an early stage in a similar sector?" Simplemente trabajando en una empresa relacionada del sector para tener una compresión real y directa del negocio que quieres impactar. Desde andentro puede tener una idea mucho más clara. Comprender como la tecnología puede hacer más fácil ese proceso y que se necesita.
-
-En el mundo ya hay un conocmiento fundamenta que busca comprender como funciona todo, este es un excelente punto para comenzar a comprender como mejorar y crear tecnología. Volver a los fundamentos y lo básico. Debes llevar tus decisiones por el Data Driven, priorizando los recursos de manera inteligente. Ahora puedes ver una presentación que puede ayudar comprender esto mejor. Test with [Minimum Viable Product] and pay atention to [Product Market Fit]. 
-
-<img width="712" alt="Screenshot 2024-03-29 130111" src="https://github.com/VelezReyes/Ver-TechFellowship/assets/92340758/9c27576a-7d6a-46b1-880c-91996708a334">
-
-## Los fundamentos del negocio.
-
-Se debe tener clientes, revenuew y proyectarse con la optención de ganacia sabiendo que los costos de producción sean muchos más bajos y permitan un margen de ganancia. Aquí te compartimos algunos recursos de los principales elementos.
-- Cost Adquisition [Client].
-- [Data Driven] mindset.
-- The fundamentals of [Team Work].
-- Focus in the [correct problem].
-- Think in the [trade-off] (What is a trade-off? See [this video]).
-- Metodo científico e interación. 
-
-Queremos cerrar presentandote este video de Oscar, nuestro invitado y súper estreña en la compresión de lo realmente importante para ser ingeniero de software y comprender el modelo de negocio.
+Start with this magistracy presentation of Oscar.
 
 [![Interview video](https://github.com/VelezReyes/Ver-TechFellowship/assets/92340758/53d975c5-07a0-4460-9119-d226731b4b89)](https://vimeo.com/928870027?share=copy)
 
+You don't have to have an entrepreneurial attitude, even if you work for someone else, in a large company, or a startup, it will still be very relevant. Now 😉, if we think like an entrepreneur, we could understand this much better. The first thing is to have something clear, **Every success story is a long story of failures** and sometimes it may seem that the path to success is flat and simple. This may be due to the way success stories are told to us and perhaps to the [Curse Knowledge Bias] of those who tell them. Also, don't forget that if you are going to start in the world of entrepreneurship, this entails advantages and disadvantages, and you must carefully analyze your alignment with this.
+
+![IMG-20170623-WA0030](https://github.com/VelezReyes/Ver-TechFellowship/assets/92340758/4f441635-ba67-4e1c-aeb6-dbad4eccc768)
+
+Creating value and thinking long-term with patience could be a good starting point. No one has started with a clear idea of ​​what the business is or even if they wanted to build that business. Something that can greatly influence you is:
+
+- Maintain a strong network of contacts that nourish you with different ideas 🧑🏽‍🤝‍🧑🏽.
+- Know varied and totally different cultures that give you a broader perspective.
+- Educate yourself, a lot and constantly 🧑‍🎓.
+- Find your point of highest potential impact.
+- Many, too many emotional tools and emotional support to face challenges and failures.
+- Know what resources you have, with what you could start right now.
+
+During this tough and somewhat bumpy process, you may receive some comments like *"you're crazy, that doesn't make sense"* and you may feel a little alone and that your ideas have no value 👎🏽. But maybe you could think *"What's the worst that could happen?"*, give context to your ideas, and understand that the possibilities of success weigh much more than the consequences of those failures that in perspective, maybe are not so serious. At least the learning would be enough. You can also forget about going solo, there are many people in the world willing to help you, you can understand better about [how to find people to work with you]. Finally, we want to give you a final idea contributed by Oscar, when asked "what was the biggest challenge you encountered?" His response has a lot to do with the [Loss Aversion Bias] 😨 and is what leads us to continue in projects that had already failed long ago, even with very clear signals.
+
+![03-Loss-Aversion-how-to-use-it-to-increase-conversions](https://github.com/VelezReyes/Ver-TechFellowship/assets/92340758/2aa2c4ec-5970-4603-a8ce-cb22bb0d4cc6)
+
+## Understanding the Signals and Connecting with the Market.
+
+Remember very well that we are connected in the society 🗺️ we are part of a complex network and that our society is based on cooperation 🤝. Keeping this in mind 🤯, we can start with what is related to the signals 📶. You can start *"building your network in the area of the problem you want to solve and you have to do your own investor mapping!"* Asking yourself 🤔, *"which companies or startups are doing something similar in an early stage in a similar sector?"* Simply working in a related company in the sector to have a real and direct understanding of the business you want to impact. From the inside, you can have a much clearer idea. Understand how technology can make that process easier and what is needed.
+
+In the world 🌍, there is already fundamental knowledge that seeks to understand how everything works; this is an excellent starting point for understanding how to improve and create technology 🧑‍🔬. Go back to the fundamentals and basics. You should make your decisions based on data-driven insights, prioritizing resources intelligently. Now you can see a presentation that can help you understand this better. Test with [Minimum Viable Product] and pay attention to [Product Market Fit] 💰.
+
+<img width="712" alt="Screenshot 2024-03-29 130111" src="https://github.com/VelezReyes/Ver-TechFellowship/assets/92340758/9c27576a-7d6a-46b1-880c-91996708a334">
+
+## The Fundamentals of Business.
+
+You must have customers, revenue, and project yourself with the aim of making a profit, knowing that production costs are much lower and allow for a profit margin. Here are some resources on the main elements:
+- Cost Acquisition [Client].
+- [Data-Driven] mindset.
+- The fundamentals of [Team Work].
+- Focus on the [correct problem].
+- Think about the [trade-off] (What is a trade-off? See [this video]).
+- Scientific method and iteration.
+
 >[!NOTE]
->Queremos ofrecerte un último recurso, relacionado con AWS y además es un juego. Es un divertido juego para aprender de AWS, aquí un [video of introduction] and the [link to the game].
+>We want to offer you one last resource, related to AWS and it's also a game. It's a fun game to learn about AWS, here's an [introduction video] and the [link to the game].
 
 <!--resources-->
 [Oscar Peña]: https://www.linkedin.com/in/oscar-pena-cabra/
-[Bias Curse of Knowledge]: https://thedecisionlab.com/reference-guide/management/curse-of-knowledge
+[Curse Knowledge Bias]: https://thedecisionlab.com/reference-guide/management/curse-of-knowledge
 [how to find people to work with you]: https://www.linkedin.com/advice/1/how-can-you-use-business-networking-find-co-founders-vgqvf
 [Loss Aversion Bias]: https://thedecisionlab.com/biases/loss-aversion
 [Client]: https://www.linkedin.com/pulse/how-much-does-cost-your-business-get-customer-growthboxuk/
@@ -106,9 +125,3 @@ Queremos cerrar presentandote este video de Oscar, nuestro invitado y súper est
 [Product Market Fit]: https://www.aha.io/roadmapping/guide/product-strategy/what-is-product-market-fit
 [video of introduction]: https://www.youtube.com/watch?v=DI8Z12LLMck
 [link to the game]: https://explore.skillbuilder.aws/learn/signin
-
-NOTES
-
-Una curiosidad: el fundador de mercado libre lo creó después de hacer un MBA en Stanford y pensar que debería tener un ‘eBay’ latinoamericano. Una tendencia es la ‘latinomericanización’ de soluciones ya hechas en el mundo internacional….
-
-Otro ejemplo by Karn: Rappi
