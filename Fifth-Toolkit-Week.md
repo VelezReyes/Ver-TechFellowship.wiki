@@ -1,13 +1,27 @@
 # Connecting with the Business Model
 
-//Pasar video por acá
+In the previous session, we connected with others to better understand their problems and needs. In software development, we have already realized that it's not just about code and technical software elements. There's one more element we want to add to this formula: the business model. Our software solutions are aimed at addressing a need or improving something, and it's important that the solution is framed within a business model that allows for sustainable, attractive, and accessible operation.
 
-//Mateo y Julian videos 
+
+Before we begin, we want to introduce you to a very important person in the Tech world in Colombia 🇨🇴. He is [Oscar Peña], a talented engineer, a scholarship recipient, an entrepreneur, and here are some ideas on how he presents himself:
+
+- Family values: learning to be a dad with a 3-year-old boy
+- Love for mathematics: international Olympiads
+- Interest in other cultures: traveled to Japan and did his master's degree
+- Entrepreneurship and accessibility: provides faster Internet access at affordable prices
+
+![brief introduce of Oscar](https://github.com/VelezReyes/Ver-TechFellowship/assets/92340758/4390baa3-c3ff-4cdd-a98f-6ae4e2d0124d)
+
+Es una persona con mucha experiencia y mucho y aportar. Nuestros Tech Fellows no desaprovecharon está oportunidad, por lo cual queremos compartir algunas de sus preguntas y las respuestas dadas por Oscar. 
+
+
+
+[Insert here videos of Julian and Mateo] 👀
 
 ilustrar
 En la sesión anterior conectamos con los otros para entender mejor los problemas y las necesidades de los otros. En el desarrollo de software ya nos hemos dado cuenta que no es sólo código y elementos técnicos de software. Hay un elemento más que queremos agregar a está formula: el modelo de negocio. Nuestras soluciones de software van enfocadas a resolver una necesidad o mejorar algo y es importante que la solución esté enmarcada en un modelo de negocio que permita un funcionamiento sustentable, atractivo y accesible. 
 
-![business canvas](https://github.com/VelezReyes/Ver-TechFellowship/assets/92340758/216cf9dd-871a-4eac-a48d-74fe16870e5f)
+
 
 ## Reflection on What is Important as a Software Engineer.
 
@@ -78,6 +92,7 @@ Queremos cerrar presentandote este video de Oscar, nuestro invitado y súper est
 >Queremos ofrecerte un último recurso, relacionado con AWS y además es un juego. Es un divertido juego para aprender de AWS, aquí un [video of introduction] and the [link to the game].
 
 <!--resources-->
+[Oscar Peña]: https://www.linkedin.com/in/oscar-pena-cabra/
 [Bias Curse of Knowledge]: https://thedecisionlab.com/reference-guide/management/curse-of-knowledge
 [how to find people to work with you]: https://www.linkedin.com/advice/1/how-can-you-use-business-networking-find-co-founders-vgqvf
 [Loss Aversion Bias]: https://thedecisionlab.com/biases/loss-aversion
