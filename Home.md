@@ -1,50 +1,124 @@
-# Ver+Tech-Fellowship
-Created by VélezReyes+ philanthropic platform, Ver+ Tech Fellowship is a talent acceleration focused on creating and supporting the next generation of Colombian technological leaders. In Colombia, you can easily predict a child’s future from the very minute they are born. The solution is for every child to access the opportunities to build their own future, a guiding pillar for VélezReyes+. Committed to creating a world with equal access to opportunities, VélezReyes+ made public to all Ver+ Tech Fellowship applicants the Fellowship’s curriculum to make it possible for more people to reach their potential in technology and beyond. 
+Welcome to the tech-fellows-col-2024 wiki!
 
-# What You Should Expect
-We will weekly update this project until the last week of the program. This program is essentially structured towards people who have at least some experience with coding, and throughout the first weeks it will include a lot of Spanish before smoothly transitioning to English-immersed lessons. You are encouraged to use an IDE like Visual Studio Code to complete exercises and future projects; be patient, curious, and enterprising to study the curriculum and find solutions; and cultivate self-discipline and commitment to complete this project.
+This is a _living container_ for all the content, instructions, and methodology that the [ver+ tech fellows program](http://velezreyesmas.com/fellows), 2024 Colombia cohort 1, is using for the duration of their program. Anything uploaded here is for free and collaborative usage under the Apache 2.0 License.
 
-While this guide is designed to be self-paced and self-taught, we highly recommend you to set learning goals. Take your time and join us as the next Colombian tech leader.
-# Curriulum
-Based on learning theories like socratic methods, project-based learning, and development of self-awareness and mindset, we established a curriculum that explores technologies like SQL, Python, architecture, back-end, front-end, and more. Each module should take an average of 5 hours to complete.
-| Module      | Date        | Seminar Materials | Assignments | Toolkit     | Discussion
-| ----------- | ----------- | ----------------- | ----------- | ----------- | -----------
-| 1    | Feb 10 2024 | [Here]() | [Here](https://docs.google.com/presentation/d/1nIV-0rxQ8p7hP5ZyHbH1G4nWfefwa_mKwlfvvIB0BnU/edit?usp=sharing) | Coming Soon! | Coming Soon!
-| 2            | Feb 17 2024 | [Here](https://docs.google.com/presentation/d/1clWoxfUFArTLeYHmVICpwgX7XJ9IpDhqbcN049YsCkQ/edit?usp=sharing) | [Here](https://github.com/VelezReyes/Ver-TechFellowship/wiki/Assignments#week-2---assignments) | Coming Soon! | Coming Soon!
-| 3           | Feb 24 2024 | [Here](https://docs.google.com/presentation/d/1YBilg0ZkDuKeLULRT12gROojC4p8jCnJw7Gw53Zl5Sg/edit#slide=id.g2a28fb4b642_0_12) |[Here](https://github.com/VelezReyes/tech-fellows-col-2024/wiki/Assignments#week-3---assignments) | Coming Soon! | Coming Soon!
-| 4  :star:   | Mar 9 2024  | Coming Soon! | Coming Soon! | Coming Soon! | Coming Soon!
-| 5           | Mar 16 2024 | Coming Soon! | Coming Soon! | Coming Soon! | Coming Soon!
-| 6           | Apr 6 2024  | Coming Soon! | Coming Soon! | Coming Soon! | Coming Soon!
-| 7           | Apr 13-14 2024| Coming Soon! | Coming Soon! | Coming Soon! | Coming Soon!
-| 8           | Apr 20 2024   | Coming Soon! | Coming Soon! | Coming Soon! | Coming Soon!
-| 9           | May 4 2024   | Coming Soon! | Coming Soon! | Coming Soon! | Coming Soon!
-| 10          | May 11 2024   | Coming Soon! | Coming Soon! |Coming Soon! | Coming Soon!
-| 11          | May 18 2024   | Coming Soon! | Coming Soon! | Coming Soon! | Coming Soon!
+This is the source of truth for the entire program. Please consult this frequently to look for updates to the syllabus, assignments, deadlines, access to new platforms, scheduling, and artifacts from the seminars. 
 
-# Resources to Improve Your English
-We will have the great challenge that as you progress, communications will be prioritized in English 🎆. This will be gradual, you should not worry, but we invite you to challenge yourself 💪🏽! Discover all that you can achieve!
+## Support
 
-It is very important that mastery of English is part of your daily life, not something limited to your practice spaces. For this, it is important:
+We have three primary teams who will be actively supporting your journey through Slack, office hours, and facilitation.
 
-- Set up your digital environment in English: set the language of your cell phone, computer, and any other device to English.
-- Do you like to share your ideas or have you always wanted to? You could try writing about what you are passionate about in English and publishing it on a platform.
-- The fact that English is the second most spoken language gives us many opportunities. You can take advantage of this by being part of English-speaking communities or discussions, preferably if they are focused on your interests. Here are some options [Medellin Software Developers], [Speaking Club], even find a partner to practice in [Meetup] and [Tandem].
+### Psychosocial [PSY]
 
-It is also important to strengthen your vocabulary. You could learn to use the *active recall* and *spaced learning* system with just a shoebox: [How To Remember Anything Forever-ish].
+Our resident space holder is Debora Rebecchi. She will be offering at least 5 hours of psychosocial therapeutic support through office hours every week. You can schedule with her in the link you'l find pinned in the #nontechlearning slack channel
 
-Take your English learning to the next level. You surely want to reach an expert level 🆙, for this, three elements have been recognized: a **controlled and predictable environment, immediate feedback, and effective practice**. For this, you could access personalized tutoring with experts. Here are some resources: [British Council | Learn English], [4000 Essential English Words] and [Lyrics Training]
-# Track Your Progress
-We recommend utilizing productivity apps for managing your process. You could use [this template on Notion] or [this template on Trello].
+Please note it is REQUIRED that you schedule an intake session with her before March 14th. But on an ongoing basis, we encourage you to use this support system often.
 
-<!-- link resources --> 
+### Engineers in Residence [EIR]
 
-[Medellin Software Developers]: https://www.facebook.com/groups/523927092899201/?hoisted_section_header_type=recently_seen&multi_permalinks=580852777206632
-[Speaking Club]: https://speakingclub.com/
-[Meetup]: https://www.meetup.com/topics/practice-english/
-[Tandem]: https://www.tandem.net/language-exchange/colombia/bogota
-[How To Remember Anything Forever-ish]: https://ncase.me/remember/
-[British Council | Learn English]: https://learnenglish.britishcouncil.org/skills/listening/b1-listening
-[4000 Essential English Words]: https://ankiweb.net/shared/info/1104981491
-[Lyrics Training]: https://lyricstraining.com/
-[this template on Notion]: https://www.notion.so/5d6b322adacf4b3487964fbd362d823b?v=66e51dc3c0c2466bb6ad1189ae2b4e5a
-[this template on Trello]: https://trello.com/templates/project-management/project-management-1x4Uql2u
+Every week we will offer ~10 total office hours for synchronous technical support. Please refer to the handbook for guidelines about how and when to use this space. These office hours are not necessarily individual -- whoever shows up at at a given time will be attended to by the EIR in a group setting.
+
+Please note it is REQUIRED that you attend at least 1 hour of office hours before February 26th. Additionally, you must RSVP with a "Yes" or "Maybe" so we can understand the expected capacity of each office hour. However, please don't let that prevent you from attending an office hour that makes sense at the last minute!
+
+The available hours are on the fellowship Google Calendar in the GREEN color.
+
+Each EIR office hour is structured in the event title with the following syntax:
+```
+[EIR OH] <name> (<skills>) {<language>}
+```
+* the `name` is mandatory since this identifies who is the EIR in charge of the office hour.
+* the `skills` might change depending on the requirements for each week. 
+* the `language` will have an abbreviation and in case of being more than one language, they will be structured as follows:  {`<language>`, `<language>`}. _For example:_ `{EN, PT}`
+
+### Community Managers [CM]
+
+Your community managers will be present and organizing on Slack! They will play the following roles:
+* Pablo Velasquez & Felipe Costa will be monitoring the #technical channel for questions with a ~24 hr response turnaround time. They will also review and give feedback on some of your assignments!
+* Melissa Simplício will be moderating most other channels include #general, #random, and more. She will also be checking in with the home groups to see how the dynamics and learning is progressing
+
+# Syllabus
+
+## Methodology
+The *ver+ tech fellowship* is based on several learning theories-- socratic methods, project based learning (PBL), inquiry based learning, and in particular, an integration of self-awareness, mindset, and skills development.
+
+We will take advantage of various learning spaces each week:
+* A synchronous ~2 hour seminar with the entire cohort + staff. These will be conducted on Zoom (link above) and usually start at 8am COL.
+* Assigned _home groups_ comprised of 4 fellows each. Home groups will receive their own occasional engineering deliverables and relational practice assignments
+* Individual assignments and practice. These will largely consist of coding practice on platforms like HackerRank, larger deployment projects, worksheets, and assigned reading/content
+* Office hours with engineers, and psychosocial support
+* English tutoring with a partner program-- look in the #english_learning channel for updates
+
+Below, we will update the syllabus on a rolling basis. The following will be provided here:
+* Assignments, reading, and expectations for next week uploaded on the day of the seminar
+* Open-sourced summary of each seminar 1 week after the session has taken place
+* Updates to our content library (feel free to suggest helpful articles and resources as you come across them!)
+
+## Artifacts
+* [Key Concepts & Frameworks](https://github.com/VelezReyes/tech-fellows-col-2024/wiki/Key-Concepts-&-Frameworks)
+
+
+| Module      | Date | Seminar Materials | Assignments | Toolkit |
+| ----------- | ----------- | ----------- | ----------- |----------- |
+| 1      | Feb 10 2024   | [Slides](https://docs.google.com/presentation/d/1nIV-0rxQ8p7hP5ZyHbH1G4nWfefwa_mKwlfvvIB0BnU/edit?usp=sharing) | [Link](https://github.com/VelezReyes/tech-fellows-col-2024/wiki/Assignments#week-1---assignments) | [Toolkit](https://github.com/VelezReyes/tech-fellows-col-2024/wiki/First-Week-Toolkit) |
+| 2      | Feb 17 2024   | [Slides](https://docs.google.com/presentation/d/1clWoxfUFArTLeYHmVICpwgX7XJ9IpDhqbcN049YsCkQ/edit?usp=sharing) | [Link](https://github.com/VelezReyes/tech-fellows-col-2024/wiki/Assignments#week-2---assignments) | [Toolkit](https://github.com/VelezReyes/tech-fellows-col-2024/wiki/Second-Week-Toolkit) |
+| 3     | Feb 24 2024   | [Slides](https://docs.google.com/presentation/d/1YBilg0ZkDuKeLULRT12gROojC4p8jCnJw7Gw53Zl5Sg/edit?usp=sharing) | [Link](https://github.com/VelezReyes/tech-fellows-col-2024/wiki/Assignments#week-3---assignments) | [Toolkit](https://github.com/VelezReyes/tech-fellows-col-2024/wiki/Third-Week-Toolkit) |
+| 4     | Mar 9 2024   | [Slides](https://docs.google.com/presentation/d/1xsJ-JlMyf-6rh4e_wg22VPkbdkBUXKpka4fBBcMoLr4/edit?usp=sharing) | [Link](https://github.com/VelezReyes/tech-fellows-col-2024/wiki/Assignments#week-4--5---assignments) | [Toolkit](https://github.com/VelezReyes/tech-fellows-col-2024/wiki/Fourth-Week-Toolkit) |
+| 5      | Mar 16 2024   | [Slides](https://docs.google.com/presentation/d/1ArSj1iJX2yfoBpbmFSWzrepjTCmOdUAztRPga8X1hYI/edit?usp=sharing) | [Link](https://docs.google.com/presentation/d/1dp_ObLpoZRwfsbozhm9AaeKxmM6SaJ3ZnevOv11pejA/edit#slide=id.g2a28fb4b642_0_12) | [Toolkit](https://github.com/VelezReyes/tech-fellows-col-2024/wiki/Fifth-Toolkit-Week) |
+| 6      | Apr 6 2024   | [Slides](https://docs.google.com/presentation/d/1dp_ObLpoZRwfsbozhm9AaeKxmM6SaJ3ZnevOv11pejA/edit#slide=id.g2a28fb4b642_0_12) | [Link](https://github.com/VelezReyes/tech-fellows-col-2024/wiki/Assignments#week-6---assignments) | [Toolkit](https://github.com/VelezReyes/tech-fellows-col-2024/wiki/Sixth-Toolkit) |
+| 7    | Apr 13-14 2024   | 🎈  | 🎈  | 🌻  |
+| 8    | Apr 20 2024   | [Slides](https://docs.google.com/presentation/d/1klNRj4u36YndwqodEDBfsbyGZZ8gIp9V4DFkzbfBAts/edit#slide=id.g1f7c02d0d41_0_71) | N/A | [Toolkit](https://github.com/VelezReyes/tech-fellows-col-2024/wiki/Seventh-Week-Toolkit) |
+| 9      | May 4 2024   | [Slides](https://docs.google.com/presentation/d/1-xq84kZAq288b4PxJfwqDgVoWce8EOrQZIS9EP41MxY/edit?usp=sharing) | Coming Soon! | [[ TBD ]] |
+| 10 ⭐    | May 11 2024   | Coming Soon! | Coming Soon! | [[ TBD ]] |
+
+
+# Fellows
+
+## Home Groups
+Home groups are assigned groups of ~4 fellows who we hope will be fostering a closer social and technical collaboration with each other! This group will serve several purposes:
+1. Our home groups are about the size of an "engineering squad" in the software industry, allowing you to take on different roles to complete assignments and learn how to work within that kind of team context
+2. A safe, more intimate space to learn, practice, get feedback, and develop relationally with other fellows
+3. Friendship!
+
+These are your _assigned_ home groups, but they are subject to change in March. We will also be using home groups to conduct activities during the seminar-- more information coming soon!
+
+| Group      | Who |
+| ---      | --- |
+| 0   | Diego Felipe Garcia Gallo - David Castrillón Vallejo - Estefania Mazo Uribe - Maria Camila Recuero Severiche |
+| 1   | Maria Fernanda Palencia Caceres - Juan Sebastian Diaz Sanchez - Miller Andres Ostos Castro - Jonattan Infante Vargas | 
+| 2   | Juan Felipe Forero - Juan Cortes - Mateo Olaya Aricapa - Oscar David Rojas Pardo |
+| 3.  | Juan Andres Bueno Ramirez - Juan Jacobo Garcia - Daniel Ruiz - Miguel Castellanos |
+| 4   | Sergio Franco - Julian Orozco - José Fernando Restrepo Sánchez - Mateo Palomá |
+| 5   | Camilo Campaz Jimenez - Felipe Rodriguez Angel - Luis Pereira - Julian Rodriguez |
+| 6   | Robinson Brito - Julian Andres Mendoza Castro - Juan Esteban Rozo Mendez - Sergio Caro |
+| 7.  | Marlon Calle Areiza - David F Castellanos Saavedra - Angel David Brand Londoño - Carlos Luis Forgiony Guerrero |
+| 8   | Gabriel Suarez - Andres Rocha - David Santiago Ocampo Nieto - Jesus Vela |
+| 9.  | Mateo Vasco - Julian Esteban Ramírez Morales - Brayan Chiquito - Diego Vargas |
+
+
+
+
+# Your Team
+
+* [Maribel Corrales](https://www.linkedin.com/in/maribelcorrales/), lead & designer
+* [Debora Rebecchi](https://www.linkedin.com/in/deborarebecchi/), facilitator & psychosocial space holder
+* [Karen Sun](https://www.linkedin.com/in/karenysun/), nerd
+* [Pablo Velasquez](http://pablovem.com), head EIR
+* [David Parra](https://www.linkedin.com/in/davidc-parrar/), EIR
+* [Daniela Varela Tabares](https://www.linkedin.com/in/daniela-varela-b69799169/), EIR
+* [Felipe Costa](https://www.linkedin.com/in/fecosta/), technical community manager
+* [Melissa Simplício](https://www.linkedin.com/in/melissa-simpl%C3%ADcio/), head scribe & community manager
+* [Scott Maher](https://www.linkedin.com/in/s-maher/), technical process designer & EIR
+* [Oscar Peña](https://www.linkedin.com/in/oscar-pena-cabra/), curriculum designer & EIR
+* [Rodulfo Prieto](https://www.linkedin.com/in/rodulfoprieto/), curriculum designer
+* [Jadver Hurtado](https://www.linkedin.com/in/jadverhurtado/), scribe
+* [Diego Felipe Gallo Garcia](https://www.linkedin.com/in/difega/), scribe
+* [Juan Jose Rojas](https://www.linkedin.com/in/juan-jose-rojas), scribe
+* [Yineth Paola Rentería Martínez](https://www.linkedin.com/in/yineth-paola-renter%C3%ADa-mart%C3%ADnez-0a2071138/), operations
+* [Daniel Uribe](https://www.linkedin.com/in/danieluribevilla/), inspirer
+* [Diego Vélez](https://www.linkedin.com/in/diegovelezg/), guest facilitator
+* [Marcelo Peterlini](https://www.linkedin.com/in/marcelo-peterlini-8a03ba22/), guest facilitator
+* [Matias Hoyl](https://www.linkedin.com/in/matiashoyl/), guest EIR
+* [Christian Picón](https://www.linkedin.com/in/christianpiconmlengineer/), guest EIR
+* [Juan Pablo Buriticá](https://www.linkedin.com/in/buritica/), guest EIR
+
+Questions? Curious about the program? Please contact karen@velezreyesmas.com for technical matters.
